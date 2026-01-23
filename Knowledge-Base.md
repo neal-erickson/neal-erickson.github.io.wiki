@@ -4,6 +4,10 @@
 
 # Architectural Patterns
 
+## Overall
+
+- https://microservices.io/patterns/index.html
+
 ## Outbox
 
 - https://microservices.io/patterns/data/transactional-outbox.html
